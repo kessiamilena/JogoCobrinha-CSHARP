@@ -1,0 +1,98 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Senaisp\\Desktop\\JogoCobrinha\\JogoDaCobrinha\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C29F540A-0918-4237-A01A-38519984B55E}|JogoDaCobrinha\\JogoDaCobrinha.csproj|c:\\users\\senaisp\\desktop\\jogocobrinha\\jogodacobrinha\\jogodacobrinha\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C29F540A-0918-4237-A01A-38519984B55E}|JogoDaCobrinha\\JogoDaCobrinha.csproj|solutionrelative:jogodacobrinha\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C29F540A-0918-4237-A01A-38519984B55E}|JogoDaCobrinha\\JogoDaCobrinha.csproj|c:\\users\\senaisp\\desktop\\jogocobrinha\\jogodacobrinha\\jogodacobrinha\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C29F540A-0918-4237-A01A-38519984B55E}|JogoDaCobrinha\\JogoDaCobrinha.csproj|solutionrelative:jogodacobrinha\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C29F540A-0918-4237-A01A-38519984B55E}|JogoDaCobrinha\\JogoDaCobrinha.csproj|c:\\users\\senaisp\\desktop\\jogocobrinha\\jogodacobrinha\\jogodacobrinha\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C29F540A-0918-4237-A01A-38519984B55E}|JogoDaCobrinha\\JogoDaCobrinha.csproj|solutionrelative:jogodacobrinha\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C29F540A-0918-4237-A01A-38519984B55E}|JogoDaCobrinha\\JogoDaCobrinha.csproj|c:\\users\\senaisp\\desktop\\jogocobrinha\\jogodacobrinha\\jogodacobrinha\\cobrinha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C29F540A-0918-4237-A01A-38519984B55E}|JogoDaCobrinha\\JogoDaCobrinha.csproj|solutionrelative:jogodacobrinha\\cobrinha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Senaisp\\Desktop\\JogoCobrinha\\JogoDaCobrinha\\JogoDaCobrinha\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "JogoDaCobrinha\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Senaisp\\Desktop\\JogoCobrinha\\JogoDaCobrinha\\JogoDaCobrinha\\Form1.Designer.cs",
+              "RelativeToolTip": "JogoDaCobrinha\\Form1.Designer.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAIwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T19:56:47.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Senaisp\\Desktop\\JogoCobrinha\\JogoDaCobrinha\\JogoDaCobrinha\\Program.cs",
+              "RelativeDocumentMoniker": "JogoDaCobrinha\\Program.cs",
+              "ToolTip": "C:\\Users\\Senaisp\\Desktop\\JogoCobrinha\\JogoDaCobrinha\\JogoDaCobrinha\\Program.cs",
+              "RelativeToolTip": "JogoDaCobrinha\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T19:50:03.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Senaisp\\Desktop\\JogoCobrinha\\JogoDaCobrinha\\JogoDaCobrinha\\Form1.cs",
+              "RelativeDocumentMoniker": "JogoDaCobrinha\\Form1.cs",
+              "ToolTip": "C:\\Users\\Senaisp\\Desktop\\JogoCobrinha\\JogoDaCobrinha\\JogoDaCobrinha\\Form1.cs",
+              "RelativeToolTip": "JogoDaCobrinha\\Form1.cs",
+              "ViewState": "AgIAAA0BAAAAAAAAAAAAABYBAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T17:40:54.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Cobrinha.cs",
+              "DocumentMoniker": "C:\\Users\\Senaisp\\Desktop\\JogoCobrinha\\JogoDaCobrinha\\JogoDaCobrinha\\Cobrinha.cs",
+              "RelativeDocumentMoniker": "JogoDaCobrinha\\Cobrinha.cs",
+              "ToolTip": "C:\\Users\\Senaisp\\Desktop\\JogoCobrinha\\JogoDaCobrinha\\JogoDaCobrinha\\Cobrinha.cs",
+              "RelativeToolTip": "JogoDaCobrinha\\Cobrinha.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAwHoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T16:53:59.67Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
